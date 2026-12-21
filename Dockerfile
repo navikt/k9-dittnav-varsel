@@ -1,4 +1,4 @@
-FROM ghcr.io/navikt/sif-baseimages/java-chainguard-25:2026.11.19.0715Z
+FROM ghcr.io/navikt/sif-baseimages/java-chainguard-25:2026.12.21.0858Z
 
 COPY build/libs/*.jar app.jar
 
